@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Lab04/Lab04.csproj" />
+  <Project Path="Messaging.Common/Messaging.Common.csproj" />
+</Solution>
